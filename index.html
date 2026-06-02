@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Heaven</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">
+            🍕 Pizza Heaven
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="#">Home</a></li>
+
+            <li><a href="#menu">Menu</a></li>
+
+            <li><a href="#cart">Cart</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+            <li class="cart-icon">
+                <a href="#cart">
+                    🛒 <span id="cart-count">0</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="tag">
+                Fresh • Hot • Delicious
+            </span>
+
+            <h1>
+                Taste The
+                <br>
+                Perfect Pizza
+            </h1>
+
+            <p>
+                Crafted with premium ingredients,
+                loaded with cheese,
+                and baked to perfection.
+            </p>
+
+            <button class="hero-btn">
+                Order Now
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="pizza-wrapper">
+
+                <img
+                    src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200"
+                    alt="Pizza"
+                    class="pizza"
+                    id="heroPizza"
+                >
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MENU -->
+
+    <section class="menu" id="menu">
+
+        <h2>Popular Pizzas</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1604382355076-af4b0eb60143?w=800" alt="">
+
+                <h3 class="pizza-name">
+                    Margherita
+                </h3>
+
+                <p>
+                    Classic cheese delight.
+                </p>
+
+                <h4 class="pizza-price">
+                    249
+                </h4>
+
+                <button class="add-btn">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?w=800" alt="">
+
+                <h3 class="pizza-name">
+                    Pepperoni
+                </h3>
+
+                <p>
+                    Loaded with pepperoni.
+                </p>
+
+                <h4 class="pizza-price">
+                    349
+                </h4>
+
+                <button class="add-btn">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1511689660979-10d2b1aada49?w=800" alt="">
+
+                <h3 class="pizza-name">
+                    Farmhouse
+                </h3>
+
+                <p>
+                    Fresh vegetables and cheese.
+                </p>
+
+                <h4 class="pizza-price">
+                    299
+                </h4>
+
+                <button class="add-btn">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?w=800" alt="">
+
+                <h3 class="pizza-name">
+                    Veggie Supreme
+                </h3>
+
+                <p>
+                    Loaded with fresh veggies.
+                </p>
+
+                <h4 class="pizza-price">
+                    329
+                </h4>
+
+                <button class="add-btn">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=800" alt="">
+
+                <h3 class="pizza-name">
+                    Cheese Burst
+                </h3>
+
+                <p>
+                    Extra cheese goodness.
+                </p>
+
+                <h4 class="pizza-price">
+                    399
+                </h4>
+
+                <button class="add-btn">
+                    Add To Cart
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=800" alt="">
+
+                <h3 class="pizza-name">
+                    Mexican Fiesta
+                </h3>
+
+                <p>
+                    Spicy Mexican flavors.
+                </p>
+
+                <h4 class="pizza-price">
+                    379
+                </h4>
+
+                <button class="add-btn">
+                    Add To Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CART -->
+
+    <section class="cart-panel" id="cart">
+
+        <h2>Your Cart</h2>
+
+        <div class="cart-content">
+
+            <ul id="cart-items">
+            </ul>
+
+            <div class="cart-summary">
+
+                <p>
+                    Items:
+                    <span id="cart-item-count">0</span>
+                </p>
+
+                <p>
+                    Total:
+                    $<span id="cart-total">0</span>
+                </p>
+
+            </div>
+
+            <button class="checkout-btn">
+                Checkout
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-box">
+
+            <p>
+                📞 +91 9875269453
+            </p>
+
+            <p>
+                ✉️ shaazadil2@gmail.com
+            </p>
+
+            <p>
+                📍 Bilaspur, Chhatisgarh
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Pizza Heaven. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
